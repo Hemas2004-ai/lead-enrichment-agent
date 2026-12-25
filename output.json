@@ -1,0 +1,161 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "success",
+    "errors": [],
+    "pages_crawled": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/company/contact-us/",
+      "https://www.postman.com/company/contact-sales/",
+      "https://www.postman.com/pricing/"
+    ],
+    "data": {
+      "company_overview": "Postman is an API platform for building and using APIs. It simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs\u2014faster.",
+      "target_audience": "Developers and teams building, testing, and managing APIs across organizations.",
+      "contact_emails": [
+        "help@postman.com",
+        "info-jp@postman.com",
+        "info@postman.com"
+      ],
+      "leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO & Co\u2011Founder",
+          "linkedin_url": "https://in.linkedin.com/in/abhinavasthana"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Chief Technology Officer & Co\u2011Founder",
+          "linkedin_url": "https://www.linkedin.com/in/ankit-sobti"
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Co\u2011Founder",
+          "linkedin_url": "https://in.linkedin.com/in/abhijitkane"
+        }
+      ],
+      "data_confidence_score": 0.9
+    },
+    "usage": {
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 4128,
+      "output_tokens": 437,
+      "estimated_cost_usd": 0.001673
+    }
+  },
+  {
+    "domain": "supabase.com",
+    "status": "success",
+    "errors": [],
+    "pages_crawled": [
+      "https://supabase.com/",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/pricing"
+    ],
+    "data": {
+      "company_overview": "Supabase offers an open\u2011source backend platform built on a full Postgres database, providing authentication, real\u2011time data sync, storage, edge functions, and vector embeddings. It enables developers to launch and scale applications quickly without managing server infrastructure.",
+      "target_audience": "Developers and product teams building web, mobile, and AI\u2011enabled applications that need a scalable, real\u2011time backend.",
+      "contact_emails": [
+        "abuse@supabase.com",
+        "help-events@supabase.com",
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "security@supabase.com"
+      ],
+      "leadership": [
+        {
+          "name": "Paul Copplestone",
+          "role": "CEO & Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/paulcopplestone"
+        },
+        {
+          "name": "Ant Wilson",
+          "role": "Co-Founder & CTO",
+          "linkedin_url": "https://sg.linkedin.com/in/ant-wilson-46179937"
+        },
+        {
+          "name": "Scott Buxton",
+          "role": "Chief Financial Officer",
+          "linkedin_url": "https://www.linkedin.com/in/scbuxton"
+        },
+        {
+          "name": "Greg Kress",
+          "role": "Founder Advocate",
+          "linkedin_url": "https://www.linkedin.com/in/gregorykress"
+        },
+        {
+          "name": "Bil Harmer",
+          "role": "CISO",
+          "linkedin_url": "https://www.linkedin.com/in/williamharmer"
+        },
+        {
+          "name": "Aaron Cort",
+          "role": "Interim CMO",
+          "linkedin_url": null
+        },
+        {
+          "name": "Rory Wilding",
+          "role": "COO/CCO",
+          "linkedin_url": null
+        },
+        {
+          "name": "Tracy Lane",
+          "role": "General Counsel",
+          "linkedin_url": null
+        },
+        {
+          "name": "Chris Caruso",
+          "role": "Chief of Staff",
+          "linkedin_url": null
+        }
+      ],
+      "data_confidence_score": 0.9
+    },
+    "usage": {
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 3754,
+      "output_tokens": 608,
+      "estimated_cost_usd": 0.00167
+    }
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "success",
+    "errors": [
+      "https://vapi.ai/about: HTTP 404",
+      "https://vapi.ai/company: HTTP 404",
+      "https://vapi.ai/contact: HTTP 404"
+    ],
+    "pages_crawled": [
+      "https://vapi.ai/",
+      "https://vapi.ai/pricing"
+    ],
+    "data": {
+      "company_overview": "Vapi provides a platform for building, deploying, and managing AI-powered voice agents with enterprise-grade scalability and compliance. It offers real-time monitoring, low-latency infrastructure, and developer-friendly APIs for rapid voice AI integration.",
+      "target_audience": "Enterprises and developers building voice AI agents for customer support, sales, and other conversational use cases.",
+      "contact_emails": [],
+      "leadership": [
+        {
+          "name": "Jordan Dearsley",
+          "role": "CEO",
+          "linkedin_url": null
+        },
+        {
+          "name": "Nikhil Gupta",
+          "role": "CTO",
+          "linkedin_url": null
+        }
+      ],
+      "data_confidence_score": 0.7
+    },
+    "usage": {
+      "model": "openai/gpt-oss-120b",
+      "input_tokens": 2723,
+      "output_tokens": 288,
+      "estimated_cost_usd": 0.001103
+    }
+  }
+]
